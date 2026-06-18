@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+apps/api/node_modules/
+apps/ui/node_modules/
+
+# Build outputs
+dist/
+apps/api/dist/
+apps/ui/dist/
+
+# Environment files
+.env
+apps/api/.env
+apps/ui/.env
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
